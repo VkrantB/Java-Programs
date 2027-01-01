@@ -20,7 +20,7 @@ public class PrintUniqueNumber {
 						k++;
 					}
 				}
-				//System.out.println("The number " + array[i] + " is repeated " + k + "times");
+				System.out.println("The number " + array[i] + " is repeated " + k + "times");
 				if (k == 1) {
 					System.out.println("The number " + array[i] + " is a unique number");
 

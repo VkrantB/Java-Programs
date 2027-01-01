@@ -14,7 +14,9 @@ on:
     branches:
       - main
       - master
-
+# Scheduled execution - Every day at 9 AM IST
+  schedule:
+    - cron: '0 16 * * *'
 jobs:
   build:
 
